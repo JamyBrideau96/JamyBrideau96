@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm Jamy, a programmer based in New-Brunswick (Canada).
+
 <!--
 **JamyBrideau96/JamyBrideau96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
